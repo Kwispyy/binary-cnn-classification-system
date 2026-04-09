@@ -1,0 +1,4 @@
+Загрузите рентген грудной клетки,Результат,Grad-CAM — куда смотрит модель,timestamp
+,"{""label"": null, ""confidences"": null}",,2026-04-04 21:25:32.327777
+,"{""label"": null, ""confidences"": null}",,2026-04-04 21:25:36.990885
+.gradio\flagged\Загрузите рентген грудной клетки\83732c8beedb6b564491\IM-0017-0001.jpeg,"{""label"": null, ""confidences"": null}",,2026-04-04 21:29:00.909486
